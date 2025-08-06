@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Villa Harmonie - Location de vacances</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white shadow-md z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <span class="text-2xl font-bold text-amber-800">Villa Harmonie</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-amber-700 transition">Accueil</a>
+                    <a href="#features" class="text-gray-700 hover:text-amber-700 transition">Caractéristiques</a>
+                    <a href="#gallery" class="text-gray-700 hover:text-amber-700 transition">Galerie</a>
+                    <a href="#contact" class="text-gray-700 hover:text-amber-700 transition">Contact</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="menu-btn" class="text-gray-700 focus:outline-none">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white pb-4 px-4">
+            <a href="#home" class="block py-2 text-gray-700 hover:text-amber-700 transition">Accueil</a>
+            <a href="#features" class="block py-2 text-gray-700 hover:text-amber-700 transition">Caractéristiques</a>
+            <a href="#gallery" class="block py-2 text-gray-700 hover:text-amber-700 transition">Galerie</a>
+            <a href="#contact" class="block py-2 text-gray-700 hover:text-amber-700 transition">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero flex items-center justify-center text-center text-white fade-in">
+        <div class="px-4 sm:px-6 lg:px-8 max-w-4xl">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6 slide-in-left">Villa Harmonie</h1>
+            <p class="text-xl md:text-2xl mb-8 slide-in-right">Votre havre de paix pour des vacances inoubliables</p>
+            <div class="mt-12 bounce">
+                <a href="#features" class="text-white">
+                    <i class="fas fa-chevron-down text-2xl"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Caractéristiques de la villa</h2>
+                <p class="text-lg text-amber-700 font-semibold mb-2">Offrez-vous un séjour d’exception à Dixinn, Conakry : cette villa est disponible à la location pour des vacances inoubliables.</p>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Une maison spacieuse et moderne conçue pour votre confort</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Salon -->
+                <div class="room-card bg-white rounded-lg overflow-hidden fade-in" style="animation-delay: 0.1s;">
+                    <div class="h-80 overflow-hidden">
+                        <img src="images/salon.jpg" 
+                             alt="Salon" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Salon spacieux</h3>
+                        <p class="text-gray-600 mb-4">Un espace lumineux et convivial avec mobilier moderne, TV écran plat et accès à la terrasse.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="tag px-3 py-1 flex items-center gap-1"><i class="fas fa-snowflake"></i> Climatisation</span>
+                    
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Chambre 1 -->
+                <div class="room-card bg-white rounded-lg overflow-hidden fade-in" style="animation-delay: 0.2s;">
+                    <div class="h-80 overflow-hidden">
+                        <img src="images/chambre.jpg" 
+                             alt="Chambre 1" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Chambre principale</h3>
+                        <p class="text-gray-600 mb-4">Lit, dressing, salle de bain privée avec douche.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="tag px-3 py-1 flex items-center gap-1"><i class="fas fa-bath"></i> Salle de bain</span>
+                            <span class="tag px-3 py-1 flex items-center gap-1"><i class="fas fa-snowflake"></i> Climatisation</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Chambre 2 -->
+                <div class="room-card bg-white rounded-lg overflow-hidden fade-in" style="animation-delay: 0.3s;">
+                    <div class="h-80 overflow-hidden">
+                        <img src="images/chambre2.jpg" 
+                             alt="Chambre 2" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Chambre secondaire</h3>
+                        <p class="text-gray-600 mb-4">Lit, salle de bain privée et rangements intégrés.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="tag px-3 py-1 flex items-center gap-1"><i class="fas fa-bath"></i> Salle de bain</span>
+                            <span class="tag px-3 py-1 flex items-center gap-1"><i class="fas fa-snowflake"></i> Climatisation</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Cuisine -->
+                <div class="room-card bg-white rounded-lg overflow-hidden fade-in" style="animation-delay: 0.4s;">
+                    <div class="h-80 overflow-hidden">
+                        <img src="images/cuisine.jpg" 
+                             alt="Cuisine" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Cuisine équipée</h3>
+                        <p class="text-gray-600 mb-4">Cuisine moderne avec électroménagers haut de gamme et îlot central pour les repas conviviaux.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="tag px-3 py-1 flex items-center gap-1"><i class="fas fa-utensils"></i> Équipée</span>
+                            <span class="tag px-3 py-1 flex items-center gap-1"><i class="fas fa-dumpster"></i> Lave-vaisselle</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Terrasse -->
+                <div class="room-card bg-white rounded-lg overflow-hidden fade-in" style="animation-delay: 0.5s;">
+                    <div class="h-64 overflow-hidden">
+                        <img src="images/terrasse.jpg" 
+                             alt="Terrasse" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Terrasse privée</h3>
+                        <p class="text-gray-600 mb-4">Espace extérieur aménagé avec salon de jardin, coin repas et vue imprenable sur les environs.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <!-- <span class="tag px-3 py-1 flex items-center gap-1"><i class="fas fa-tree"></i> Mobilier extérieur</span>
+                            <span class="tag px-3 py-1 flex items-center gap-1"><i class="fas fa-fire"></i> Barbecue</span> -->
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Galerie photos</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Découvrez l'élégance et le confort de Villa Harmonie</p>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="gallery-item h-80">
+                    <img src="images/salon.jpg" 
+                         alt="Chambre" class="w-full h-full object-cover">
+                </div>
+                <div class="gallery-item h-80">
+                    <img src="images/chambre.jpg" 
+                         alt="Salon" class="w-full h-full object-cover">
+                </div>
+                <div class="gallery-item h-80">
+                    <img src="images/toilette.jpg" 
+                         alt="Cuisine" class="w-full h-full object-cover">
+                </div>
+                <div class="gallery-item h-80">
+                    <img src="images/chambre2.jpg" 
+                         alt="Salle de bain" class="w-full h-full object-cover">
+                </div>
+                <div class="gallery-item h-80">
+                    <img src="images/toilette2.jpg" 
+                         alt="Toilette" class="w-full h-full object-cover">
+                </div>
+                <div class="gallery-item h-80">
+                    <img src="images/cuisine.jpg" 
+                         alt="Vue extérieure" class="w-full h-full object-cover">
+                </div>
+                   <div class="gallery-item h-80">
+                    <img src="images/terrasse.jpg" 
+                         alt="Vue extérieure" class="w-full h-full object-cover">
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Contactez-nous</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Disponible pour répondre à toutes vos questions et organiser votre séjour</p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                
+                <div class="bg-gray-50 p-8 rounded-xl">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6">Informations de contact</h3>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="bg-amber-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-map-marker-alt text-amber-700"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800 mb-1">Adresse</h4>
+                                <p class="text-gray-600">Villa Harmonie, Quartier Dixinn Foulah, Conakry, Guinée</p>
+                                <p class="text-gray-400 italic mt-2">Une maison d'exception située dans le quartier résidentiel de Dixinn, offrant calme et élégance.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="bg-amber-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-phone-alt text-amber-700"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800 mb-1">Téléphone</h4>
+                                <p class="text-gray-600">+224 622 253 810</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="bg-amber-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-envelope text-amber-700"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800 mb-1">Email</h4>
+                                <p class="text-gray-600">ousmanedialloemat86@gmail.com</p>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map -->
+    <div class="h-96 w-full">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3934.5220266262904!2d-13.672039726478557!3d9.55018859053348!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xf1cd6cf8c9591f3%3A0xedc1940aca45aa55!2sPolyclinique%20de%20Dixinn!5e0!3m2!1sfr!2s!4v1754483660736!5m2!1sfr!2s" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Villa Harmonie</h3>
+                    <p class="text-gray-400">Une maison d'exception pour des vacances inoubliables dans un cadre idyllique.</p>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Liens rapides</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-400 hover:text-white transition">Accueil</a></li>
+                        <li><a href="#features" class="text-gray-400 hover:text-white transition">Caractéristiques</a></li>
+                        <li><a href="#gallery" class="text-gray-400 hover:text-white transition">Galerie</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-12 pt-8">
+                <p class="text-gray-400 text-sm">© 2023 Villa Harmonie. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <button id="back-to-top" class="fixed bottom-8 right-8 bg-amber-700 text-white w-12 h-12 rounded-full flex items-center justify-center shadow-lg transition opacity-0 invisible">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
